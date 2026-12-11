@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:30+01:00",
+ "updated": "2026-12-11T22:53+01:00",
  "series": {
   "ps5-digital": {
    "game": [
@@ -1366,6 +1366,10 @@
     [
      "2026-12-11 09:30",
      799.99
+    ],
+    [
+     "2026-12-11 22:53",
+     799.99
     ]
    ],
    "fnac": [
@@ -1402,80 +1406,80 @@
  },
  "status": {
   "ps5-digital|mediamarkt": {
-   "fails": 160,
+   "fails": 161,
    "last_error": "HTTP 403 (bloqueo)",
-   "last_try": "2026-12-11 09:30"
+   "last_try": "2026-12-11 22:53"
   },
   "ps5-digital|pccomponentes": {
-   "fails": 160,
+   "fails": 161,
    "last_error": "HTTP 403 (bloqueo)",
-   "last_try": "2026-12-11 09:30"
+   "last_try": "2026-12-11 22:53"
   },
   "ps5-digital|game": {
-   "fails": 73,
+   "fails": 74,
    "last_ok": "2026-11-03 00:51",
    "last_error": "HTTP 404",
    "method": "jsonld",
-   "last_try": "2026-12-11 09:30"
+   "last_try": "2026-12-11 22:53"
   },
   "ps5-digital|fnac": {
-   "fails": 96,
+   "fails": 97,
    "last_error": "HTTP 403 (bloqueo)",
-   "last_try": "2026-12-11 09:30",
+   "last_try": "2026-12-11 22:53",
    "last_ok": "2026-10-22 12:05",
    "method": "jsonld"
   },
   "ps5-lector|mediamarkt": {
-   "fails": 160,
+   "fails": 161,
    "last_error": "HTTP 403 (bloqueo)",
-   "last_try": "2026-12-11 09:30"
+   "last_try": "2026-12-11 22:53"
   },
   "ps5-lector|pccomponentes": {
-   "fails": 160,
+   "fails": 161,
    "last_error": "HTTP 403 (bloqueo)",
-   "last_try": "2026-12-11 09:30"
+   "last_try": "2026-12-11 22:53"
   },
   "ps5-lector|game": {
-   "fails": 73,
+   "fails": 74,
    "last_ok": "2026-11-03 00:51",
    "last_error": "HTTP 404",
    "method": "jsonld",
-   "last_try": "2026-12-11 09:30"
+   "last_try": "2026-12-11 22:53"
   },
   "ps5-lector|fnac": {
-   "fails": 71,
+   "fails": 72,
    "last_error": "HTTP 403 (bloqueo)",
-   "last_try": "2026-12-11 09:30",
+   "last_try": "2026-12-11 22:53",
    "last_ok": "2026-11-03 23:16",
    "method": "jsonld"
   },
   "ps5-pro|pccomponentes": {
-   "fails": 160,
+   "fails": 161,
    "last_error": "HTTP 403 (bloqueo)",
-   "last_try": "2026-12-11 09:30"
+   "last_try": "2026-12-11 22:53"
   },
   "ps5-pro|game": {
    "fails": 0,
-   "last_ok": "2026-12-11 09:30",
+   "last_ok": "2026-12-11 22:53",
    "last_error": null,
    "method": "jsonld"
   },
   "ps5-pro|fnac": {
-   "fails": 2,
+   "fails": 3,
    "last_error": "HTTP 403 (bloqueo)",
-   "last_try": "2026-12-11 09:30",
+   "last_try": "2026-12-11 22:53",
    "last_ok": "2026-12-10 07:48",
    "method": "jsonld"
   },
   "dualsense|pccomponentes": {
-   "fails": 160,
+   "fails": 161,
    "last_error": "HTTP 403 (bloqueo)",
-   "last_try": "2026-12-11 09:30"
+   "last_try": "2026-12-11 22:53"
   },
   "dualsense|fnac": {
-   "fails": 29,
+   "fails": 30,
    "last_error": "HTTP 403 (bloqueo)",
-   "last_try": "2026-12-11 09:30",
+   "last_try": "2026-12-11 22:53",
    "last_ok": "2026-11-25 16:29",
    "method": "jsonld"
   }
